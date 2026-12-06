@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f0e5">
+    <meta name="description" content="A playful German-speaking challenge for two friends. Remember the words, speak German, and use as many as you can.">
+    <title>Wort-Duell! — Speak German, remember the words</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="online.css">
+    <script src="words.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="#" id="home-link" aria-label="Wort-Duell home">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+          <path d="M8 8v10c0 3 2 5 5 5h16c3 0 5 2 5 5v6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="8" cy="8" r="4" fill="currentColor"/>
+          <circle cx="34" cy="34" r="4" fill="#d65d4b"/>
+          <circle cx="29" cy="23" r="3" fill="#a9c33b"/>
+        </svg>
+        <span>Wort<span class="brand-dash">-</span>Duell<span class="brand-bang">!</span></span>
+      </a>
+      <div class="topbar-route" aria-label="Game progress">
+        <div class="route-track" id="route-track"></div>
+      </div>
+      <div class="save-state" id="save-state" role="status" aria-live="polite">
+        <span class="save-dot" aria-hidden="true"></span>
+        <span id="save-state-text">Saved on this device</span>
+      </div>
+    </header>
+    <main id="app" class="app-shell" tabindex="-1"></main>
+    <footer class="site-footer">
+      <span>Made for two friends and a little German courage.</span>
+      <span>Ein Wort nach dem anderen.</span>
+    </footer>
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

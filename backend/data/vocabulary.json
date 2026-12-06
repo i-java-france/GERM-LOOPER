@@ -1,0 +1,1794 @@
+[
+  {
+    "id": "A1-Alltag-0",
+    "level": "A1",
+    "topic": "Alltag",
+    "german": "der Morgen",
+    "english": "morning",
+    "example": "Am Morgen trinke ich einen Tee."
+  },
+  {
+    "id": "A1-Alltag-1",
+    "level": "A1",
+    "topic": "Alltag",
+    "german": "die Uhr",
+    "english": "clock; watch",
+    "example": "Die Uhr hängt an der Wand."
+  },
+  {
+    "id": "A1-Alltag-2",
+    "level": "A1",
+    "topic": "Alltag",
+    "german": "das Handy",
+    "english": "mobile phone",
+    "example": "Mein Handy liegt auf dem Tisch."
+  },
+  {
+    "id": "A1-Alltag-3",
+    "level": "A1",
+    "topic": "Alltag",
+    "german": "der Bus",
+    "english": "bus",
+    "example": "Der Bus kommt um acht Uhr."
+  },
+  {
+    "id": "A1-Alltag-4",
+    "level": "A1",
+    "topic": "Alltag",
+    "german": "die Straße",
+    "english": "street",
+    "example": "Unsere Straße ist sehr ruhig."
+  },
+  {
+    "id": "A1-Alltag-5",
+    "level": "A1",
+    "topic": "Alltag",
+    "german": "der Termin",
+    "english": "appointment",
+    "example": "Ich habe heute einen Termin."
+  },
+  {
+    "id": "A1-Alltag-6",
+    "level": "A1",
+    "topic": "Alltag",
+    "german": "die Wohnung",
+    "english": "apartment",
+    "example": "Die Wohnung hat zwei Zimmer."
+  },
+  {
+    "id": "A1-Freundschaft-0",
+    "level": "A1",
+    "topic": "Freundschaft",
+    "german": "der Freund",
+    "english": "friend (male)",
+    "example": "Mein Freund wohnt ganz in der Nähe."
+  },
+  {
+    "id": "A1-Freundschaft-1",
+    "level": "A1",
+    "topic": "Freundschaft",
+    "german": "die Freundin",
+    "english": "friend (female)",
+    "example": "Meine Freundin spielt gern Tennis."
+  },
+  {
+    "id": "A1-Freundschaft-2",
+    "level": "A1",
+    "topic": "Freundschaft",
+    "german": "zusammen",
+    "english": "together",
+    "example": "Wir kochen heute zusammen."
+  },
+  {
+    "id": "A1-Freundschaft-3",
+    "level": "A1",
+    "topic": "Freundschaft",
+    "german": "helfen",
+    "english": "to help",
+    "example": "Kannst du mir bitte helfen?"
+  },
+  {
+    "id": "A1-Freundschaft-4",
+    "level": "A1",
+    "topic": "Freundschaft",
+    "german": "nett",
+    "english": "nice; kind",
+    "example": "Deine Nachbarn sind sehr nett."
+  },
+  {
+    "id": "A1-Freundschaft-5",
+    "level": "A1",
+    "topic": "Freundschaft",
+    "german": "besuchen",
+    "english": "to visit",
+    "example": "Am Samstag besuchen wir unsere Freunde."
+  },
+  {
+    "id": "A1-Freundschaft-6",
+    "level": "A1",
+    "topic": "Freundschaft",
+    "german": "lachen",
+    "english": "to laugh",
+    "example": "Wir lachen über den Film."
+  },
+  {
+    "id": "A1-Arbeit-0",
+    "level": "A1",
+    "topic": "Arbeit",
+    "german": "der Beruf",
+    "english": "profession; job",
+    "example": "Mein Beruf ist interessant."
+  },
+  {
+    "id": "A1-Arbeit-1",
+    "level": "A1",
+    "topic": "Arbeit",
+    "german": "der Chef",
+    "english": "boss",
+    "example": "Der Chef kommt um neun Uhr."
+  },
+  {
+    "id": "A1-Arbeit-2",
+    "level": "A1",
+    "topic": "Arbeit",
+    "german": "arbeiten",
+    "english": "to work",
+    "example": "Meine Eltern arbeiten heute lange."
+  },
+  {
+    "id": "A1-Arbeit-3",
+    "level": "A1",
+    "topic": "Arbeit",
+    "german": "die Pause",
+    "english": "break",
+    "example": "In der Pause trinken wir Kaffee."
+  },
+  {
+    "id": "A1-Arbeit-4",
+    "level": "A1",
+    "topic": "Arbeit",
+    "german": "pünktlich",
+    "english": "on time",
+    "example": "Der Zug ist heute pünktlich."
+  },
+  {
+    "id": "A1-Arbeit-5",
+    "level": "A1",
+    "topic": "Arbeit",
+    "german": "die Kollegin",
+    "english": "female colleague",
+    "example": "Meine Kollegin spricht Englisch."
+  },
+  {
+    "id": "A1-Arbeit-6",
+    "level": "A1",
+    "topic": "Arbeit",
+    "german": "lernen",
+    "english": "to learn",
+    "example": "Ich lerne neue Wörter."
+  },
+  {
+    "id": "A1-Liebe-0",
+    "level": "A1",
+    "topic": "Liebe",
+    "german": "der Kuss",
+    "english": "kiss",
+    "example": "Sie gibt ihm einen Kuss."
+  },
+  {
+    "id": "A1-Liebe-1",
+    "level": "A1",
+    "topic": "Liebe",
+    "german": "lieben",
+    "english": "to love",
+    "example": "Wir lieben unsere kleine Stadt."
+  },
+  {
+    "id": "A1-Liebe-2",
+    "level": "A1",
+    "topic": "Liebe",
+    "german": "das Herz",
+    "english": "heart",
+    "example": "Auf der Karte ist ein rotes Herz."
+  },
+  {
+    "id": "A1-Liebe-3",
+    "level": "A1",
+    "topic": "Liebe",
+    "german": "romantisch",
+    "english": "romantic",
+    "example": "Das kleine Café ist sehr romantisch."
+  },
+  {
+    "id": "A1-Liebe-4",
+    "level": "A1",
+    "topic": "Liebe",
+    "german": "der Brief",
+    "english": "letter",
+    "example": "Er schreibt einen Brief an seine Freundin."
+  },
+  {
+    "id": "A1-Liebe-5",
+    "level": "A1",
+    "topic": "Liebe",
+    "german": "vermissen",
+    "english": "to miss someone",
+    "example": "Ich vermisse dich sehr."
+  },
+  {
+    "id": "A1-Liebe-6",
+    "level": "A1",
+    "topic": "Liebe",
+    "german": "zusammen",
+    "english": "together",
+    "example": "Sie wohnen seit einem Jahr zusammen."
+  },
+  {
+    "id": "A1-Reisen-0",
+    "level": "A1",
+    "topic": "Reisen",
+    "german": "der Zug",
+    "english": "train",
+    "example": "Unser Zug fährt um zehn Uhr ab."
+  },
+  {
+    "id": "A1-Reisen-1",
+    "level": "A1",
+    "topic": "Reisen",
+    "german": "der Bahnhof",
+    "english": "train station",
+    "example": "Der Bahnhof ist nicht weit."
+  },
+  {
+    "id": "A1-Reisen-2",
+    "level": "A1",
+    "topic": "Reisen",
+    "german": "die Fahrkarte",
+    "english": "ticket",
+    "example": "Eine Fahrkarte nach Berlin, bitte."
+  },
+  {
+    "id": "A1-Reisen-3",
+    "level": "A1",
+    "topic": "Reisen",
+    "german": "reisen",
+    "english": "to travel",
+    "example": "Wir reisen im Sommer nach Italien."
+  },
+  {
+    "id": "A1-Reisen-4",
+    "level": "A1",
+    "topic": "Reisen",
+    "german": "die Stadt",
+    "english": "city",
+    "example": "Die Stadt hat einen schönen Park."
+  },
+  {
+    "id": "A1-Reisen-5",
+    "level": "A1",
+    "topic": "Reisen",
+    "german": "das Hotel",
+    "english": "hotel",
+    "example": "Das Hotel ist direkt am Meer."
+  },
+  {
+    "id": "A1-Reisen-6",
+    "level": "A1",
+    "topic": "Reisen",
+    "german": "die Karte",
+    "english": "map; card",
+    "example": "Auf der Karte finden wir den Weg."
+  },
+  {
+    "id": "A1-Familie-0",
+    "level": "A1",
+    "topic": "Familie",
+    "german": "die Mutter",
+    "english": "mother",
+    "example": "Meine Mutter macht einen Apfelkuchen."
+  },
+  {
+    "id": "A1-Familie-1",
+    "level": "A1",
+    "topic": "Familie",
+    "german": "der Vater",
+    "english": "father",
+    "example": "Mein Vater liest die Zeitung."
+  },
+  {
+    "id": "A1-Familie-2",
+    "level": "A1",
+    "topic": "Familie",
+    "german": "das Kind",
+    "english": "child",
+    "example": "Das Kind spielt im Garten."
+  },
+  {
+    "id": "A1-Familie-3",
+    "level": "A1",
+    "topic": "Familie",
+    "german": "die Schwester",
+    "english": "sister",
+    "example": "Meine Schwester wohnt in Hamburg."
+  },
+  {
+    "id": "A1-Familie-4",
+    "level": "A1",
+    "topic": "Familie",
+    "german": "der Bruder",
+    "english": "brother",
+    "example": "Mein Bruder hat ein neues Fahrrad."
+  },
+  {
+    "id": "A1-Familie-5",
+    "level": "A1",
+    "topic": "Familie",
+    "german": "die Oma",
+    "english": "grandmother",
+    "example": "Am Sonntag besuchen wir die Oma."
+  },
+  {
+    "id": "A1-Familie-6",
+    "level": "A1",
+    "topic": "Familie",
+    "german": "der Opa",
+    "english": "grandfather",
+    "example": "Der Opa erzählt eine Geschichte."
+  },
+  {
+    "id": "A1-Essen-0",
+    "level": "A1",
+    "topic": "Essen",
+    "german": "das Brot",
+    "english": "bread",
+    "example": "Zum Frühstück esse ich Brot mit Käse."
+  },
+  {
+    "id": "A1-Essen-1",
+    "level": "A1",
+    "topic": "Essen",
+    "german": "der Apfel",
+    "english": "apple",
+    "example": "Der Apfel ist süß und knackig."
+  },
+  {
+    "id": "A1-Essen-2",
+    "level": "A1",
+    "topic": "Essen",
+    "german": "das Wasser",
+    "english": "water",
+    "example": "Ein Glas Wasser, bitte."
+  },
+  {
+    "id": "A1-Essen-3",
+    "level": "A1",
+    "topic": "Essen",
+    "german": "kochen",
+    "english": "to cook",
+    "example": "Heute koche ich eine Suppe."
+  },
+  {
+    "id": "A1-Essen-4",
+    "level": "A1",
+    "topic": "Essen",
+    "german": "essen",
+    "english": "to eat",
+    "example": "Wir essen gern zusammen."
+  },
+  {
+    "id": "A1-Essen-5",
+    "level": "A1",
+    "topic": "Essen",
+    "german": "lecker",
+    "english": "delicious",
+    "example": "Die Nudeln sind wirklich lecker."
+  },
+  {
+    "id": "A1-Essen-6",
+    "level": "A1",
+    "topic": "Essen",
+    "german": "die Milch",
+    "english": "milk",
+    "example": "Für den Kakao brauche ich Milch."
+  },
+  {
+    "id": "A1-Freizeit-0",
+    "level": "A1",
+    "topic": "Freizeit",
+    "german": "der Sport",
+    "english": "sport",
+    "example": "Sport macht mir viel Spaß."
+  },
+  {
+    "id": "A1-Freizeit-1",
+    "level": "A1",
+    "topic": "Freizeit",
+    "german": "die Musik",
+    "english": "music",
+    "example": "Im Auto hören wir Musik."
+  },
+  {
+    "id": "A1-Freizeit-2",
+    "level": "A1",
+    "topic": "Freizeit",
+    "german": "spielen",
+    "english": "to play",
+    "example": "Die Kinder spielen im Park."
+  },
+  {
+    "id": "A1-Freizeit-3",
+    "level": "A1",
+    "topic": "Freizeit",
+    "german": "das Buch",
+    "english": "book",
+    "example": "Das Buch ist sehr spannend."
+  },
+  {
+    "id": "A1-Freizeit-4",
+    "level": "A1",
+    "topic": "Freizeit",
+    "german": "tanzen",
+    "english": "to dance",
+    "example": "Am Abend tanzen wir zusammen."
+  },
+  {
+    "id": "A1-Freizeit-5",
+    "level": "A1",
+    "topic": "Freizeit",
+    "german": "der Park",
+    "english": "park",
+    "example": "Im Park treffen wir unsere Freunde."
+  },
+  {
+    "id": "A1-Freizeit-6",
+    "level": "A1",
+    "topic": "Freizeit",
+    "german": "die Freizeit",
+    "english": "free time",
+    "example": "In meiner Freizeit male ich gern."
+  },
+  {
+    "id": "A2-Alltag-0",
+    "level": "A2",
+    "topic": "Alltag",
+    "german": "der Einkauf",
+    "english": "shopping; purchase",
+    "example": "Nach der Arbeit erledige ich den Einkauf."
+  },
+  {
+    "id": "A2-Alltag-1",
+    "level": "A2",
+    "topic": "Alltag",
+    "german": "die Rechnung",
+    "english": "bill; invoice",
+    "example": "Können Sie mir bitte die Rechnung bringen?"
+  },
+  {
+    "id": "A2-Alltag-2",
+    "level": "A2",
+    "topic": "Alltag",
+    "german": "der Schlüssel",
+    "english": "key",
+    "example": "Ich habe meinen Schlüssel zu Hause vergessen."
+  },
+  {
+    "id": "A2-Alltag-3",
+    "level": "A2",
+    "topic": "Alltag",
+    "german": "die Nachbarin",
+    "english": "female neighbor",
+    "example": "Unsere Nachbarin gießt die Blumen."
+  },
+  {
+    "id": "A2-Alltag-4",
+    "level": "A2",
+    "topic": "Alltag",
+    "german": "aufstehen",
+    "english": "to get up",
+    "example": "Unter der Woche stehe ich früh auf."
+  },
+  {
+    "id": "A2-Alltag-5",
+    "level": "A2",
+    "topic": "Alltag",
+    "german": "die Hausaufgabe",
+    "english": "homework",
+    "example": "Nach dem Abendessen mache ich meine Hausaufgaben."
+  },
+  {
+    "id": "A2-Alltag-6",
+    "level": "A2",
+    "topic": "Alltag",
+    "german": "bequem",
+    "english": "comfortable",
+    "example": "Der neue Sessel ist sehr bequem."
+  },
+  {
+    "id": "A2-Freundschaft-0",
+    "level": "A2",
+    "topic": "Freundschaft",
+    "german": "das Vertrauen",
+    "english": "trust",
+    "example": "Vertrauen ist für eine Freundschaft wichtig."
+  },
+  {
+    "id": "A2-Freundschaft-1",
+    "level": "A2",
+    "topic": "Freundschaft",
+    "german": "sich verabreden",
+    "english": "to arrange to meet",
+    "example": "Wir verabreden uns für Freitag."
+  },
+  {
+    "id": "A2-Freundschaft-2",
+    "level": "A2",
+    "topic": "Freundschaft",
+    "german": "zuverlässig",
+    "english": "reliable",
+    "example": "Auf meine Freunde kann ich mich verlassen."
+  },
+  {
+    "id": "A2-Freundschaft-3",
+    "level": "A2",
+    "topic": "Freundschaft",
+    "german": "der Vorschlag",
+    "english": "suggestion",
+    "example": "Dein Vorschlag klingt wirklich gut."
+  },
+  {
+    "id": "A2-Freundschaft-4",
+    "level": "A2",
+    "topic": "Freundschaft",
+    "german": "sich entschuldigen",
+    "english": "to apologize",
+    "example": "Ich entschuldige mich für die Verspätung."
+  },
+  {
+    "id": "A2-Freundschaft-5",
+    "level": "A2",
+    "topic": "Freundschaft",
+    "german": "die Einladung",
+    "english": "invitation",
+    "example": "Danke für die Einladung zum Essen."
+  },
+  {
+    "id": "A2-Freundschaft-6",
+    "level": "A2",
+    "topic": "Freundschaft",
+    "german": "gemeinsam",
+    "english": "together; jointly",
+    "example": "Gemeinsam finden wir eine Lösung."
+  },
+  {
+    "id": "A2-Arbeit-0",
+    "level": "A2",
+    "topic": "Arbeit",
+    "german": "die Bewerbung",
+    "english": "application",
+    "example": "Sie schickt ihre Bewerbung an die Firma."
+  },
+  {
+    "id": "A2-Arbeit-1",
+    "level": "A2",
+    "topic": "Arbeit",
+    "german": "der Arbeitsplatz",
+    "english": "workplace",
+    "example": "Mein Arbeitsplatz ist im zweiten Stock."
+  },
+  {
+    "id": "A2-Arbeit-2",
+    "level": "A2",
+    "topic": "Arbeit",
+    "german": "die Besprechung",
+    "english": "meeting",
+    "example": "Die Besprechung beginnt in fünf Minuten."
+  },
+  {
+    "id": "A2-Arbeit-3",
+    "level": "A2",
+    "topic": "Arbeit",
+    "german": "der Feierabend",
+    "english": "end of the workday",
+    "example": "Nach Feierabend gehe ich ins Schwimmbad."
+  },
+  {
+    "id": "A2-Arbeit-4",
+    "level": "A2",
+    "topic": "Arbeit",
+    "german": "verdienen",
+    "english": "to earn",
+    "example": "Er verdient sein Geld als Koch."
+  },
+  {
+    "id": "A2-Arbeit-5",
+    "level": "A2",
+    "topic": "Arbeit",
+    "german": "die Erfahrung",
+    "english": "experience",
+    "example": "Sie hat viel Erfahrung im Verkauf."
+  },
+  {
+    "id": "A2-Arbeit-6",
+    "level": "A2",
+    "topic": "Arbeit",
+    "german": "sich bewerben",
+    "english": "to apply",
+    "example": "Ich bewerbe mich um eine neue Stelle."
+  },
+  {
+    "id": "A2-Liebe-0",
+    "level": "A2",
+    "topic": "Liebe",
+    "german": "die Beziehung",
+    "english": "relationship",
+    "example": "Ihre Beziehung ist schon sehr lange glücklich."
+  },
+  {
+    "id": "A2-Liebe-1",
+    "level": "A2",
+    "topic": "Liebe",
+    "german": "sich verlieben",
+    "english": "to fall in love",
+    "example": "Die beiden haben sich im Urlaub verliebt."
+  },
+  {
+    "id": "A2-Liebe-2",
+    "level": "A2",
+    "topic": "Liebe",
+    "german": "ehrlich",
+    "english": "honest",
+    "example": "Ein ehrliches Gespräch hilft uns weiter."
+  },
+  {
+    "id": "A2-Liebe-3",
+    "level": "A2",
+    "topic": "Liebe",
+    "german": "die Überraschung",
+    "english": "surprise",
+    "example": "Er plant eine kleine Überraschung für sie."
+  },
+  {
+    "id": "A2-Liebe-4",
+    "level": "A2",
+    "topic": "Liebe",
+    "german": "sich kümmern um",
+    "english": "to care for",
+    "example": "Sie kümmert sich liebevoll um ihren Partner."
+  },
+  {
+    "id": "A2-Liebe-5",
+    "level": "A2",
+    "topic": "Liebe",
+    "german": "der Jahrestag",
+    "english": "anniversary",
+    "example": "Ihren Jahrestag feiern sie in einem Restaurant."
+  },
+  {
+    "id": "A2-Liebe-6",
+    "level": "A2",
+    "topic": "Liebe",
+    "german": "glücklich",
+    "english": "happy",
+    "example": "Zusammen sind sie sehr glücklich."
+  },
+  {
+    "id": "A2-Reisen-0",
+    "level": "A2",
+    "topic": "Reisen",
+    "german": "die Unterkunft",
+    "english": "accommodation",
+    "example": "Wir suchen eine günstige Unterkunft am See."
+  },
+  {
+    "id": "A2-Reisen-1",
+    "level": "A2",
+    "topic": "Reisen",
+    "german": "umsteigen",
+    "english": "to change trains",
+    "example": "In Köln müssen wir in einen anderen Zug umsteigen."
+  },
+  {
+    "id": "A2-Reisen-2",
+    "level": "A2",
+    "topic": "Reisen",
+    "german": "die Verspätung",
+    "english": "delay",
+    "example": "Wegen einer Verspätung warten wir am Bahnhof."
+  },
+  {
+    "id": "A2-Reisen-3",
+    "level": "A2",
+    "topic": "Reisen",
+    "german": "der Reiseführer",
+    "english": "travel guide",
+    "example": "Im Reiseführer stehen viele gute Tipps."
+  },
+  {
+    "id": "A2-Reisen-4",
+    "level": "A2",
+    "topic": "Reisen",
+    "german": "die Jugendherberge",
+    "english": "youth hostel",
+    "example": "Die Jugendherberge liegt nahe am Zentrum."
+  },
+  {
+    "id": "A2-Reisen-5",
+    "level": "A2",
+    "topic": "Reisen",
+    "german": "erkunden",
+    "english": "to explore",
+    "example": "Am Nachmittag erkunden wir die Altstadt."
+  },
+  {
+    "id": "A2-Reisen-6",
+    "level": "A2",
+    "topic": "Reisen",
+    "german": "die Abfahrt",
+    "english": "departure",
+    "example": "Die Abfahrt ist um Viertel nach neun."
+  },
+  {
+    "id": "A2-Familie-0",
+    "level": "A2",
+    "topic": "Familie",
+    "german": "die Kindheit",
+    "english": "childhood",
+    "example": "In meiner Kindheit lebte ich auf dem Land."
+  },
+  {
+    "id": "A2-Familie-1",
+    "level": "A2",
+    "topic": "Familie",
+    "german": "der Cousin",
+    "english": "cousin",
+    "example": "Mein Cousin besucht uns am Wochenende."
+  },
+  {
+    "id": "A2-Familie-2",
+    "level": "A2",
+    "topic": "Familie",
+    "german": "die Verwandten",
+    "english": "relatives",
+    "example": "An Feiertagen treffen sich alle Verwandten."
+  },
+  {
+    "id": "A2-Familie-3",
+    "level": "A2",
+    "topic": "Familie",
+    "german": "erziehen",
+    "english": "to raise; bring up",
+    "example": "Eltern erziehen ihre Kinder auf unterschiedliche Weise."
+  },
+  {
+    "id": "A2-Familie-4",
+    "level": "A2",
+    "topic": "Familie",
+    "german": "die Feier",
+    "english": "celebration",
+    "example": "Für die Feier backen wir einen Kuchen."
+  },
+  {
+    "id": "A2-Familie-5",
+    "level": "A2",
+    "topic": "Familie",
+    "german": "sich verstehen",
+    "english": "to get along",
+    "example": "Die Geschwister verstehen sich sehr gut."
+  },
+  {
+    "id": "A2-Familie-6",
+    "level": "A2",
+    "topic": "Familie",
+    "german": "der Haushalt",
+    "english": "household",
+    "example": "Wir teilen uns die Arbeit im Haushalt."
+  },
+  {
+    "id": "A2-Essen-0",
+    "level": "A2",
+    "topic": "Essen",
+    "german": "die Zutat",
+    "english": "ingredient",
+    "example": "Frische Zutaten machen das Essen besonders gut."
+  },
+  {
+    "id": "A2-Essen-1",
+    "level": "A2",
+    "topic": "Essen",
+    "german": "das Rezept",
+    "english": "recipe",
+    "example": "Für das Rezept braucht man zwei Eier."
+  },
+  {
+    "id": "A2-Essen-2",
+    "level": "A2",
+    "topic": "Essen",
+    "german": "die Speisekarte",
+    "english": "menu",
+    "example": "Darf ich bitte die Speisekarte sehen?"
+  },
+  {
+    "id": "A2-Essen-3",
+    "level": "A2",
+    "topic": "Essen",
+    "german": "braten",
+    "english": "to fry; roast",
+    "example": "Wir braten das Gemüse in einer Pfanne."
+  },
+  {
+    "id": "A2-Essen-4",
+    "level": "A2",
+    "topic": "Essen",
+    "german": "die Nachspeise",
+    "english": "dessert",
+    "example": "Als Nachspeise gibt es Obstsalat."
+  },
+  {
+    "id": "A2-Essen-5",
+    "level": "A2",
+    "topic": "Essen",
+    "german": "scharf",
+    "english": "spicy; hot",
+    "example": "Die Soße ist mir ein bisschen zu scharf."
+  },
+  {
+    "id": "A2-Essen-6",
+    "level": "A2",
+    "topic": "Essen",
+    "german": "bestellen",
+    "english": "to order",
+    "example": "Wir bestellen eine große Pizza."
+  },
+  {
+    "id": "A2-Freizeit-0",
+    "level": "A2",
+    "topic": "Freizeit",
+    "german": "die Ausstellung",
+    "english": "exhibition",
+    "example": "Am Samstag besuchen wir eine Fotoausstellung."
+  },
+  {
+    "id": "A2-Freizeit-1",
+    "level": "A2",
+    "topic": "Freizeit",
+    "german": "das Konzert",
+    "english": "concert",
+    "example": "Für das Konzert haben wir Karten gekauft."
+  },
+  {
+    "id": "A2-Freizeit-2",
+    "level": "A2",
+    "topic": "Freizeit",
+    "german": "wandern",
+    "english": "to hike",
+    "example": "Im Herbst wandern wir gern in den Bergen."
+  },
+  {
+    "id": "A2-Freizeit-3",
+    "level": "A2",
+    "topic": "Freizeit",
+    "german": "die Mannschaft",
+    "english": "team",
+    "example": "Unsere Mannschaft trainiert zweimal pro Woche."
+  },
+  {
+    "id": "A2-Freizeit-4",
+    "level": "A2",
+    "topic": "Freizeit",
+    "german": "der Verein",
+    "english": "club; association",
+    "example": "Sie ist seit Jahren in einem Sportverein."
+  },
+  {
+    "id": "A2-Freizeit-5",
+    "level": "A2",
+    "topic": "Freizeit",
+    "german": "sich entspannen",
+    "english": "to relax",
+    "example": "Nach dem Spaziergang entspanne ich mich."
+  },
+  {
+    "id": "A2-Freizeit-6",
+    "level": "A2",
+    "topic": "Freizeit",
+    "german": "die Freizeitaktivität",
+    "english": "leisure activity",
+    "example": "Schwimmen ist eine beliebte Freizeitaktivität."
+  },
+  {
+    "id": "B1-Alltag-0",
+    "level": "B1",
+    "topic": "Alltag",
+    "german": "die Entscheidung",
+    "english": "decision",
+    "example": "Nach langem Überlegen traf sie eine Entscheidung."
+  },
+  {
+    "id": "B1-Alltag-1",
+    "level": "B1",
+    "topic": "Alltag",
+    "german": "die Gewohnheit",
+    "english": "habit",
+    "example": "Es ist eine gute Gewohnheit, jeden Tag zu lesen."
+  },
+  {
+    "id": "B1-Alltag-2",
+    "level": "B1",
+    "topic": "Alltag",
+    "german": "sich erinnern an",
+    "english": "to remember",
+    "example": "Er erinnert sich gern an seine Schulzeit."
+  },
+  {
+    "id": "B1-Alltag-3",
+    "level": "B1",
+    "topic": "Alltag",
+    "german": "die Umgebung",
+    "english": "surroundings",
+    "example": "In der neuen Umgebung fühlt sie sich wohl."
+  },
+  {
+    "id": "B1-Alltag-4",
+    "level": "B1",
+    "topic": "Alltag",
+    "german": "erledigen",
+    "english": "to take care of; complete",
+    "example": "Vor dem Wochenende muss ich noch einiges erledigen."
+  },
+  {
+    "id": "B1-Alltag-5",
+    "level": "B1",
+    "topic": "Alltag",
+    "german": "die Veränderung",
+    "english": "change",
+    "example": "Die Veränderung im Alltag war zuerst ungewohnt."
+  },
+  {
+    "id": "B1-Alltag-6",
+    "level": "B1",
+    "topic": "Alltag",
+    "german": "sich beeilen",
+    "english": "to hurry",
+    "example": "Wir müssen uns beeilen, sonst verpassen wir den Bus."
+  },
+  {
+    "id": "B1-Freundschaft-0",
+    "level": "B1",
+    "topic": "Freundschaft",
+    "german": "die Unterstützung",
+    "english": "support",
+    "example": "In schwierigen Zeiten ist ihre Unterstützung wichtig."
+  },
+  {
+    "id": "B1-Freundschaft-1",
+    "level": "B1",
+    "topic": "Freundschaft",
+    "german": "aufeinander zählen",
+    "english": "to count on each other",
+    "example": "Gute Freunde können immer aufeinander zählen."
+  },
+  {
+    "id": "B1-Freundschaft-2",
+    "level": "B1",
+    "topic": "Freundschaft",
+    "german": "das Missverständnis",
+    "english": "misunderstanding",
+    "example": "Ein kurzes Gespräch klärte das Missverständnis."
+  },
+  {
+    "id": "B1-Freundschaft-3",
+    "level": "B1",
+    "topic": "Freundschaft",
+    "german": "die Rücksicht",
+    "english": "consideration",
+    "example": "In einer Wohngemeinschaft nimmt jeder Rücksicht."
+  },
+  {
+    "id": "B1-Freundschaft-4",
+    "level": "B1",
+    "topic": "Freundschaft",
+    "german": "offen",
+    "english": "open; frank",
+    "example": "Sie sprechen offen über ihre Probleme."
+  },
+  {
+    "id": "B1-Freundschaft-5",
+    "level": "B1",
+    "topic": "Freundschaft",
+    "german": "der Ausflug",
+    "english": "outing; excursion",
+    "example": "Gemeinsam planen sie einen Ausflug ans Meer."
+  },
+  {
+    "id": "B1-Freundschaft-6",
+    "level": "B1",
+    "topic": "Freundschaft",
+    "german": "sich versöhnen",
+    "english": "to make up",
+    "example": "Nach dem Streit konnten sie sich versöhnen."
+  },
+  {
+    "id": "B1-Arbeit-0",
+    "level": "B1",
+    "topic": "Arbeit",
+    "german": "die Verantwortung",
+    "english": "responsibility",
+    "example": "In dieser Position trägt sie viel Verantwortung."
+  },
+  {
+    "id": "B1-Arbeit-1",
+    "level": "B1",
+    "topic": "Arbeit",
+    "german": "die Besprechung",
+    "english": "meeting",
+    "example": "Während der Besprechung sammeln wir neue Ideen."
+  },
+  {
+    "id": "B1-Arbeit-2",
+    "level": "B1",
+    "topic": "Arbeit",
+    "german": "die Herausforderung",
+    "english": "challenge",
+    "example": "Der neue Auftrag ist eine spannende Herausforderung."
+  },
+  {
+    "id": "B1-Arbeit-3",
+    "level": "B1",
+    "topic": "Arbeit",
+    "german": "die Arbeitsbedingung",
+    "english": "working condition",
+    "example": "Faire Arbeitsbedingungen sind allen wichtig."
+  },
+  {
+    "id": "B1-Arbeit-4",
+    "level": "B1",
+    "topic": "Arbeit",
+    "german": "vereinbaren",
+    "english": "to arrange; agree",
+    "example": "Wir müssen einen Termin für das Gespräch vereinbaren."
+  },
+  {
+    "id": "B1-Arbeit-5",
+    "level": "B1",
+    "topic": "Arbeit",
+    "german": "die Fähigkeit",
+    "english": "skill; ability",
+    "example": "Teamarbeit ist eine wichtige Fähigkeit."
+  },
+  {
+    "id": "B1-Arbeit-6",
+    "level": "B1",
+    "topic": "Arbeit",
+    "german": "die Weiterbildung",
+    "english": "professional development",
+    "example": "Nach der Weiterbildung bekam er neue Aufgaben."
+  },
+  {
+    "id": "B1-Liebe-0",
+    "level": "B1",
+    "topic": "Liebe",
+    "german": "die Zuneigung",
+    "english": "affection",
+    "example": "Ihre Zuneigung zeigt sich in kleinen Gesten."
+  },
+  {
+    "id": "B1-Liebe-1",
+    "level": "B1",
+    "topic": "Liebe",
+    "german": "die Erwartung",
+    "english": "expectation",
+    "example": "In einer Beziehung sollte man über Erwartungen sprechen."
+  },
+  {
+    "id": "B1-Liebe-2",
+    "level": "B1",
+    "topic": "Liebe",
+    "german": "miteinander",
+    "english": "with one another",
+    "example": "Sie können miteinander über alles reden."
+  },
+  {
+    "id": "B1-Liebe-3",
+    "level": "B1",
+    "topic": "Liebe",
+    "german": "die Nähe",
+    "english": "closeness",
+    "example": "Auch nach dem Umzug blieb die Nähe zwischen ihnen."
+  },
+  {
+    "id": "B1-Liebe-4",
+    "level": "B1",
+    "topic": "Liebe",
+    "german": "der Kompromiss",
+    "english": "compromise",
+    "example": "Am Ende fanden sie einen fairen Kompromiss."
+  },
+  {
+    "id": "B1-Liebe-5",
+    "level": "B1",
+    "topic": "Liebe",
+    "german": "vertrauen",
+    "english": "to trust",
+    "example": "Sie vertraut ihrem Partner vollkommen."
+  },
+  {
+    "id": "B1-Liebe-6",
+    "level": "B1",
+    "topic": "Liebe",
+    "german": "die Gemeinsamkeit",
+    "english": "thing in common",
+    "example": "Musik ist eine wichtige Gemeinsamkeit der beiden."
+  },
+  {
+    "id": "B1-Reisen-0",
+    "level": "B1",
+    "topic": "Reisen",
+    "german": "die Sehenswürdigkeit",
+    "english": "sight; attraction",
+    "example": "Die Altstadt ist die bekannteste Sehenswürdigkeit."
+  },
+  {
+    "id": "B1-Reisen-1",
+    "level": "B1",
+    "topic": "Reisen",
+    "german": "die Reisezeit",
+    "english": "travel time; season",
+    "example": "Außerhalb der Ferien ist die Reisezeit oft ruhiger."
+  },
+  {
+    "id": "B1-Reisen-2",
+    "level": "B1",
+    "topic": "Reisen",
+    "german": "sich zurechtfinden",
+    "english": "to find one's way",
+    "example": "Mit der Karte kann ich mich gut zurechtfinden."
+  },
+  {
+    "id": "B1-Reisen-3",
+    "level": "B1",
+    "topic": "Reisen",
+    "german": "die Grenze",
+    "english": "border",
+    "example": "Der Zug überquert bald die österreichische Grenze."
+  },
+  {
+    "id": "B1-Reisen-4",
+    "level": "B1",
+    "topic": "Reisen",
+    "german": "die Buchung",
+    "english": "booking",
+    "example": "Die Buchung des Zimmers ist bereits bestätigt."
+  },
+  {
+    "id": "B1-Reisen-5",
+    "level": "B1",
+    "topic": "Reisen",
+    "german": "der Eindruck",
+    "english": "impression",
+    "example": "Die Reise hat einen bleibenden Eindruck hinterlassen."
+  },
+  {
+    "id": "B1-Reisen-6",
+    "level": "B1",
+    "topic": "Reisen",
+    "german": "die Landschaft",
+    "english": "landscape",
+    "example": "Die Landschaft verändert sich hinter dem Pass."
+  },
+  {
+    "id": "B1-Familie-0",
+    "level": "B1",
+    "topic": "Familie",
+    "german": "die Erziehung",
+    "english": "upbringing",
+    "example": "Eine gute Erziehung braucht Geduld und Vertrauen."
+  },
+  {
+    "id": "B1-Familie-1",
+    "level": "B1",
+    "topic": "Familie",
+    "german": "die Generation",
+    "english": "generation",
+    "example": "Jede Generation bringt eigene Ideen mit."
+  },
+  {
+    "id": "B1-Familie-2",
+    "level": "B1",
+    "topic": "Familie",
+    "german": "die Verantwortung",
+    "english": "responsibility",
+    "example": "Die Familie übernimmt gemeinsam Verantwortung."
+  },
+  {
+    "id": "B1-Familie-3",
+    "level": "B1",
+    "topic": "Familie",
+    "german": "der Familienalltag",
+    "english": "family life",
+    "example": "Im Familienalltag müssen alle gut zusammenarbeiten."
+  },
+  {
+    "id": "B1-Familie-4",
+    "level": "B1",
+    "topic": "Familie",
+    "german": "die Erinnerung",
+    "english": "memory",
+    "example": "Das Foto weckt eine schöne Erinnerung."
+  },
+  {
+    "id": "B1-Familie-5",
+    "level": "B1",
+    "topic": "Familie",
+    "german": "unterstützen",
+    "english": "to support",
+    "example": "Die Geschwister unterstützen sich gegenseitig."
+  },
+  {
+    "id": "B1-Familie-6",
+    "level": "B1",
+    "topic": "Familie",
+    "german": "der Zusammenhalt",
+    "english": "solidarity; cohesion",
+    "example": "Der Zusammenhalt der Familie gibt ihr Kraft."
+  },
+  {
+    "id": "B1-Essen-0",
+    "level": "B1",
+    "topic": "Essen",
+    "german": "die Ernährung",
+    "english": "diet; nutrition",
+    "example": "Eine ausgewogene Ernährung ist wichtig."
+  },
+  {
+    "id": "B1-Essen-1",
+    "level": "B1",
+    "topic": "Essen",
+    "german": "die Mahlzeit",
+    "english": "meal",
+    "example": "Die warme Mahlzeit essen wir meistens abends."
+  },
+  {
+    "id": "B1-Essen-2",
+    "level": "B1",
+    "topic": "Essen",
+    "german": "die Auswahl",
+    "english": "selection",
+    "example": "Das Restaurant bietet eine große Auswahl an Gerichten."
+  },
+  {
+    "id": "B1-Essen-3",
+    "level": "B1",
+    "topic": "Essen",
+    "german": "die Verpackung",
+    "english": "packaging",
+    "example": "Viele achten auf eine umweltfreundliche Verpackung."
+  },
+  {
+    "id": "B1-Essen-4",
+    "level": "B1",
+    "topic": "Essen",
+    "german": "regional",
+    "english": "local; regional",
+    "example": "Der Markt verkauft vor allem regionale Produkte."
+  },
+  {
+    "id": "B1-Essen-5",
+    "level": "B1",
+    "topic": "Essen",
+    "german": "die Ernährung",
+    "english": "diet; nutrition",
+    "example": "Im Kurs sprechen wir über gesunde Ernährung."
+  },
+  {
+    "id": "B1-Essen-6",
+    "level": "B1",
+    "topic": "Essen",
+    "german": "zubereiten",
+    "english": "to prepare",
+    "example": "Für das Fest bereiten wir ein vegetarisches Gericht zu."
+  },
+  {
+    "id": "B1-Freizeit-0",
+    "level": "B1",
+    "topic": "Freizeit",
+    "german": "die Leidenschaft",
+    "english": "passion",
+    "example": "Fotografie ist seit Jahren ihre große Leidenschaft."
+  },
+  {
+    "id": "B1-Freizeit-1",
+    "level": "B1",
+    "topic": "Freizeit",
+    "german": "sich engagieren",
+    "english": "to get involved",
+    "example": "Viele Jugendliche engagieren sich im Verein."
+  },
+  {
+    "id": "B1-Freizeit-2",
+    "level": "B1",
+    "topic": "Freizeit",
+    "german": "der Wettbewerb",
+    "english": "competition",
+    "example": "Beim Wettbewerb gewann das Team den ersten Preis."
+  },
+  {
+    "id": "B1-Freizeit-3",
+    "level": "B1",
+    "topic": "Freizeit",
+    "german": "die Veranstaltung",
+    "english": "event",
+    "example": "Die Veranstaltung findet im Freien statt."
+  },
+  {
+    "id": "B1-Freizeit-4",
+    "level": "B1",
+    "topic": "Freizeit",
+    "german": "der Ausgleich",
+    "english": "balance; counterbalance",
+    "example": "Gartenarbeit ist für ihn ein guter Ausgleich."
+  },
+  {
+    "id": "B1-Freizeit-5",
+    "level": "B1",
+    "topic": "Freizeit",
+    "german": "die Gelegenheit",
+    "english": "opportunity",
+    "example": "Im Urlaub hatten wir Gelegenheit, viel zu wandern."
+  },
+  {
+    "id": "B1-Freizeit-6",
+    "level": "B1",
+    "topic": "Freizeit",
+    "german": "kreativ",
+    "english": "creative",
+    "example": "In ihrer Freizeit arbeitet sie an kreativen Projekten."
+  },
+  {
+    "id": "B2-Alltag-0",
+    "level": "B2",
+    "topic": "Alltag",
+    "german": "die Vereinbarkeit",
+    "english": "compatibility; work-life balance",
+    "example": "Flexible Zeiten verbessern die Vereinbarkeit von Beruf und Familie."
+  },
+  {
+    "id": "B2-Alltag-1",
+    "level": "B2",
+    "topic": "Alltag",
+    "german": "der Aufwand",
+    "english": "effort; expense",
+    "example": "Der Aufwand für den Umzug war größer als erwartet."
+  },
+  {
+    "id": "B2-Alltag-2",
+    "level": "B2",
+    "topic": "Alltag",
+    "german": "die Lebensqualität",
+    "english": "quality of life",
+    "example": "Grünflächen erhöhen die Lebensqualität im Viertel."
+  },
+  {
+    "id": "B2-Alltag-3",
+    "level": "B2",
+    "topic": "Alltag",
+    "german": "sich auseinandersetzen mit",
+    "english": "to engage with",
+    "example": "Wir setzen uns kritisch mit dem Thema auseinander."
+  },
+  {
+    "id": "B2-Alltag-4",
+    "level": "B2",
+    "topic": "Alltag",
+    "german": "die Maßnahme",
+    "english": "measure; action",
+    "example": "Die neue Maßnahme spart im Alltag viel Zeit."
+  },
+  {
+    "id": "B2-Alltag-5",
+    "level": "B2",
+    "topic": "Alltag",
+    "german": "unabhängig",
+    "english": "independent",
+    "example": "Sie möchte finanziell unabhängig bleiben."
+  },
+  {
+    "id": "B2-Alltag-6",
+    "level": "B2",
+    "topic": "Alltag",
+    "german": "die Selbstständigkeit",
+    "english": "independence",
+    "example": "Mit der neuen Aufgabe wächst seine Selbstständigkeit."
+  },
+  {
+    "id": "B2-Freundschaft-0",
+    "level": "B2",
+    "topic": "Freundschaft",
+    "german": "die Verbundenheit",
+    "english": "bond; connection",
+    "example": "Trotz der Entfernung spüren sie eine starke Verbundenheit."
+  },
+  {
+    "id": "B2-Freundschaft-1",
+    "level": "B2",
+    "topic": "Freundschaft",
+    "german": "die Verlässlichkeit",
+    "english": "reliability",
+    "example": "Verlässlichkeit ist für eine langjährige Freundschaft entscheidend."
+  },
+  {
+    "id": "B2-Freundschaft-2",
+    "level": "B2",
+    "topic": "Freundschaft",
+    "german": "etwas nachvollziehen",
+    "english": "to understand; relate to",
+    "example": "Ich kann gut nachvollziehen, warum dich das ärgert."
+  },
+  {
+    "id": "B2-Freundschaft-3",
+    "level": "B2",
+    "topic": "Freundschaft",
+    "german": "die Offenheit",
+    "english": "openness",
+    "example": "Ihre Offenheit machte das schwierige Gespräch leichter."
+  },
+  {
+    "id": "B2-Freundschaft-4",
+    "level": "B2",
+    "topic": "Freundschaft",
+    "german": "die Wertschätzung",
+    "english": "appreciation",
+    "example": "Er zeigt seinen Freunden regelmäßig seine Wertschätzung."
+  },
+  {
+    "id": "B2-Freundschaft-5",
+    "level": "B2",
+    "topic": "Freundschaft",
+    "german": "der Zusammenhalt",
+    "english": "solidarity; cohesion",
+    "example": "Der Zusammenhalt der Gruppe blieb auch in Krisen stark."
+  },
+  {
+    "id": "B2-Freundschaft-6",
+    "level": "B2",
+    "topic": "Freundschaft",
+    "german": "sich aussprechen",
+    "english": "to talk things out",
+    "example": "Nach dem Streit wollten sie sich in Ruhe aussprechen."
+  },
+  {
+    "id": "B2-Arbeit-0",
+    "level": "B2",
+    "topic": "Arbeit",
+    "german": "die Arbeitsbelastung",
+    "english": "workload",
+    "example": "Eine klare Planung kann die Arbeitsbelastung verringern."
+  },
+  {
+    "id": "B2-Arbeit-1",
+    "level": "B2",
+    "topic": "Arbeit",
+    "german": "die Vereinbarung",
+    "english": "agreement",
+    "example": "Beide Seiten hielten sich an die Vereinbarung."
+  },
+  {
+    "id": "B2-Arbeit-2",
+    "level": "B2",
+    "topic": "Arbeit",
+    "german": "die Zuständigkeit",
+    "english": "responsibility; remit",
+    "example": "Die Zuständigkeit für das Projekt wurde neu verteilt."
+  },
+  {
+    "id": "B2-Arbeit-3",
+    "level": "B2",
+    "topic": "Arbeit",
+    "german": "die Einschätzung",
+    "english": "assessment",
+    "example": "Ihre Einschätzung der Lage war sehr hilfreich."
+  },
+  {
+    "id": "B2-Arbeit-4",
+    "level": "B2",
+    "topic": "Arbeit",
+    "german": "die Voraussetzung",
+    "english": "prerequisite",
+    "example": "Gute Kommunikation ist eine wichtige Voraussetzung."
+  },
+  {
+    "id": "B2-Arbeit-5",
+    "level": "B2",
+    "topic": "Arbeit",
+    "german": "die Zusammenarbeit",
+    "english": "collaboration",
+    "example": "Die Zusammenarbeit mit dem Team funktioniert ausgezeichnet."
+  },
+  {
+    "id": "B2-Arbeit-6",
+    "level": "B2",
+    "topic": "Arbeit",
+    "german": "aushandeln",
+    "english": "to negotiate",
+    "example": "Die Beschäftigten konnten bessere Bedingungen aushandeln."
+  },
+  {
+    "id": "B2-Liebe-0",
+    "level": "B2",
+    "topic": "Liebe",
+    "german": "die Partnerschaft",
+    "english": "partnership",
+    "example": "Eine gleichberechtigte Partnerschaft braucht gegenseitigen Respekt."
+  },
+  {
+    "id": "B2-Liebe-1",
+    "level": "B2",
+    "topic": "Liebe",
+    "german": "die Verbundenheit",
+    "english": "connection; bond",
+    "example": "Gemeinsame Erlebnisse stärken ihre Verbundenheit."
+  },
+  {
+    "id": "B2-Liebe-2",
+    "level": "B2",
+    "topic": "Liebe",
+    "german": "die Auseinandersetzung",
+    "english": "disagreement; discussion",
+    "example": "Eine konstruktive Auseinandersetzung kann die Beziehung stärken."
+  },
+  {
+    "id": "B2-Liebe-3",
+    "level": "B2",
+    "topic": "Liebe",
+    "german": "die Kompromissbereitschaft",
+    "english": "willingness to compromise",
+    "example": "Kompromissbereitschaft hilft beiden, eine Lösung zu finden."
+  },
+  {
+    "id": "B2-Liebe-4",
+    "level": "B2",
+    "topic": "Liebe",
+    "german": "die Rückmeldung",
+    "english": "feedback",
+    "example": "Sie bat ihren Partner um eine ehrliche Rückmeldung."
+  },
+  {
+    "id": "B2-Liebe-5",
+    "level": "B2",
+    "topic": "Liebe",
+    "german": "sich entfremden",
+    "english": "to become estranged",
+    "example": "Ohne Gespräche können sich Menschen langsam entfremden."
+  },
+  {
+    "id": "B2-Liebe-6",
+    "level": "B2",
+    "topic": "Liebe",
+    "german": "die Zärtlichkeit",
+    "english": "tenderness",
+    "example": "Eine kleine Geste voller Zärtlichkeit überraschte ihn."
+  },
+  {
+    "id": "B2-Reisen-0",
+    "level": "B2",
+    "topic": "Reisen",
+    "german": "die Reiseroute",
+    "english": "travel itinerary",
+    "example": "Wegen des Wetters änderten wir unsere Reiseroute."
+  },
+  {
+    "id": "B2-Reisen-1",
+    "level": "B2",
+    "topic": "Reisen",
+    "german": "die Anbindung",
+    "english": "transport connection",
+    "example": "Das Dorf hat eine gute Anbindung an die Bahn."
+  },
+  {
+    "id": "B2-Reisen-2",
+    "level": "B2",
+    "topic": "Reisen",
+    "german": "die Auszeit",
+    "english": "time away; break",
+    "example": "Nach dem anstrengenden Jahr nahm sie sich eine Auszeit."
+  },
+  {
+    "id": "B2-Reisen-3",
+    "level": "B2",
+    "topic": "Reisen",
+    "german": "der Aufenthalt",
+    "english": "stay",
+    "example": "Während des Aufenthalts besuchten wir mehrere Museen."
+  },
+  {
+    "id": "B2-Reisen-4",
+    "level": "B2",
+    "topic": "Reisen",
+    "german": "sich orientieren",
+    "english": "to find one's bearings",
+    "example": "An der Kreuzung mussten wir uns neu orientieren."
+  },
+  {
+    "id": "B2-Reisen-5",
+    "level": "B2",
+    "topic": "Reisen",
+    "german": "die Unterkunft",
+    "english": "accommodation",
+    "example": "Die Unterkunft lag außerhalb des überfüllten Zentrums."
+  },
+  {
+    "id": "B2-Reisen-6",
+    "level": "B2",
+    "topic": "Reisen",
+    "german": "die Reisewarnung",
+    "english": "travel advisory",
+    "example": "Vor der Abreise prüfte er die aktuelle Reisewarnung."
+  },
+  {
+    "id": "B2-Familie-0",
+    "level": "B2",
+    "topic": "Familie",
+    "german": "die Lebensphase",
+    "english": "stage of life",
+    "example": "In dieser Lebensphase verändern sich die Bedürfnisse der Familie."
+  },
+  {
+    "id": "B2-Familie-1",
+    "level": "B2",
+    "topic": "Familie",
+    "german": "die Fürsorge",
+    "english": "care",
+    "example": "Die Fürsorge der Angehörigen gab ihr viel Sicherheit."
+  },
+  {
+    "id": "B2-Familie-2",
+    "level": "B2",
+    "topic": "Familie",
+    "german": "die Generationenfrage",
+    "english": "generational issue",
+    "example": "Bei der Generationenfrage treffen oft verschiedene Werte aufeinander."
+  },
+  {
+    "id": "B2-Familie-3",
+    "level": "B2",
+    "topic": "Familie",
+    "german": "der Erziehungsstil",
+    "english": "parenting style",
+    "example": "Die Eltern diskutierten lange über ihren Erziehungsstil."
+  },
+  {
+    "id": "B2-Familie-4",
+    "level": "B2",
+    "topic": "Familie",
+    "german": "die Vereinbarkeit",
+    "english": "compatibility; work-life balance",
+    "example": "Die Vereinbarkeit von Pflege und Arbeit ist eine Herausforderung."
+  },
+  {
+    "id": "B2-Familie-5",
+    "level": "B2",
+    "topic": "Familie",
+    "german": "die Angehörigen",
+    "english": "family members; relatives",
+    "example": "Die Angehörigen trafen gemeinsam eine wichtige Entscheidung."
+  },
+  {
+    "id": "B2-Familie-6",
+    "level": "B2",
+    "topic": "Familie",
+    "german": "die Familienkonstellation",
+    "english": "family constellation",
+    "example": "Jede Familienkonstellation bringt eigene Fragen mit sich."
+  },
+  {
+    "id": "B2-Essen-0",
+    "level": "B2",
+    "topic": "Essen",
+    "german": "die Lebensmittelverschwendung",
+    "english": "food waste",
+    "example": "Mit guter Planung lässt sich Lebensmittelverschwendung vermeiden."
+  },
+  {
+    "id": "B2-Essen-1",
+    "level": "B2",
+    "topic": "Essen",
+    "german": "die Herkunft",
+    "english": "origin",
+    "example": "Auf der Speisekarte steht die Herkunft der Zutaten."
+  },
+  {
+    "id": "B2-Essen-2",
+    "level": "B2",
+    "topic": "Essen",
+    "german": "die Zubereitungsart",
+    "english": "method of preparation",
+    "example": "Die schonende Zubereitungsart erhält den Geschmack."
+  },
+  {
+    "id": "B2-Essen-3",
+    "level": "B2",
+    "topic": "Essen",
+    "german": "die Geschmacksrichtung",
+    "english": "flavor profile",
+    "example": "Die Kräuter geben dem Gericht eine frische Geschmacksrichtung."
+  },
+  {
+    "id": "B2-Essen-4",
+    "level": "B2",
+    "topic": "Essen",
+    "german": "nachhaltig",
+    "english": "sustainable",
+    "example": "Das Café verwendet möglichst nachhaltig erzeugte Produkte."
+  },
+  {
+    "id": "B2-Essen-5",
+    "level": "B2",
+    "topic": "Essen",
+    "german": "die Unverträglichkeit",
+    "english": "intolerance",
+    "example": "Wegen einer Unverträglichkeit fragt sie nach den Zutaten."
+  },
+  {
+    "id": "B2-Essen-6",
+    "level": "B2",
+    "topic": "Essen",
+    "german": "die Landwirtschaft",
+    "english": "agriculture",
+    "example": "Regionale Landwirtschaft versorgt viele kleine Märkte."
+  },
+  {
+    "id": "B2-Freizeit-0",
+    "level": "B2",
+    "topic": "Freizeit",
+    "german": "die Auseinandersetzung",
+    "english": "engagement; examination",
+    "example": "Im Buch setzt sich die Autorin mit dem Thema auseinander."
+  },
+  {
+    "id": "B2-Freizeit-1",
+    "level": "B2",
+    "topic": "Freizeit",
+    "german": "die Selbstverwirklichung",
+    "english": "self-fulfillment",
+    "example": "Für ihn ist Musik ein Weg zur Selbstverwirklichung."
+  },
+  {
+    "id": "B2-Freizeit-2",
+    "level": "B2",
+    "topic": "Freizeit",
+    "german": "die Begeisterung",
+    "english": "enthusiasm",
+    "example": "Ihre Begeisterung für das Theater ist ansteckend."
+  },
+  {
+    "id": "B2-Freizeit-3",
+    "level": "B2",
+    "topic": "Freizeit",
+    "german": "die Voraussetzung",
+    "english": "prerequisite",
+    "example": "Regelmäßiges Üben ist eine Voraussetzung für den Wettbewerb."
+  },
+  {
+    "id": "B2-Freizeit-4",
+    "level": "B2",
+    "topic": "Freizeit",
+    "german": "die Vielfalt",
+    "english": "diversity",
+    "example": "Das Kulturzentrum zeigt die Vielfalt der Stadt."
+  },
+  {
+    "id": "B2-Freizeit-5",
+    "level": "B2",
+    "topic": "Freizeit",
+    "german": "sich widmen",
+    "english": "to devote oneself to",
+    "example": "Am Wochenende widmet sie sich ihrem Garten."
+  },
+  {
+    "id": "B2-Freizeit-6",
+    "level": "B2",
+    "topic": "Freizeit",
+    "german": "die Freizeitgestaltung",
+    "english": "leisure activities",
+    "example": "Die Stadt bietet viele Möglichkeiten zur Freizeitgestaltung."
+  }
+]

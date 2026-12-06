@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f3f0e5">
+    <meta name="description" content="Play Wort-Duell online with friends. Speak German, remember the words, and score together.">
+    <title>Wort-Duell! — Online</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="online.css">
+    <script src="config.js" defer></script>
+    <script src="online-i18n.js" defer></script>
+    <script src="online-api.js" defer></script>
+    <script src="online.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar online-topbar">
+      <a class="brand" href="index.html">
+        <svg class="brand-mark" viewBox="0 0 42 42" aria-hidden="true">
+          <path d="M8 8v10c0 3 2 5 5 5h16c3 0 5 2 5 5v6" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="8" cy="8" r="4" fill="currentColor"/>
+          <circle cx="34" cy="34" r="4" fill="#d65d4b"/>
+          <circle cx="29" cy="23" r="3" fill="#a9c33b"/>
+        </svg>
+        <span>Wort<span class="brand-dash">-</span>Duell<span class="brand-bang">!</span></span>
+      </a>
+      <div class="online-header-actions">
+        <label class="sr-only" for="ui-language">Language</label>
+        <select id="ui-language" class="language-select" aria-label="Language">
+          <option value="en">English</option>
+          <option value="de">Deutsch</option>
+          <option value="ar">العربية</option>
+        </select>
+        <a class="button button-quiet" href="index.html" id="local-game-link">Local game</a>
+      </div>
+    </header>
+    <main id="online-app" class="app-shell online-shell" tabindex="-1">
+      <p class="online-loading" role="status">Loading Wort-Duell online…</p>
+    </main>
+    <footer class="site-footer">
+      <span>Made for two friends and a little German courage.</span>
+      <span>Ein Wort nach dem anderen.</span>
+    </footer>
+    <div id="online-toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
